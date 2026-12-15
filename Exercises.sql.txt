@@ -1,0 +1,78 @@
+-- Chinook SQL Exercises (SQLite)
+-- Write your query under each question and run it with
+-- "Run on active connection" above the @block line.
+
+-- LEVEL 1: Looking at data
+
+-- @block Exercise 1
+-- Show all columns of the first 15 rows from the artists table.
+
+
+-- @block Exercise 2
+-- Show only the first and last names of all customers.
+
+
+-- @block Exercise 3
+-- Find all customers who live in Germany.
+
+
+-- @block Exercise 4
+-- List all tracks that cost more than 0.99.
+
+
+-- @block Exercise 5
+-- Show the 10 longest tracks, longest first.
+
+
+-- LEVEL 2: Filtering smarter
+
+-- @block Exercise 6
+-- Find all artists whose name starts with "The".
+
+
+-- @block Exercise 7
+-- List every country customers come from, each country only once.
+
+
+-- @block Exercise 8
+-- Find customers from Brazil, France, or Canada using one condition.
+
+
+-- @block Exercise 9
+-- Find all invoices with a total between 10 and 20.
+
+
+-- LEVEL 3: Counting and summarizing
+
+-- @block Exercise 10
+-- How many tracks are in the database?
+
+
+-- @block Exercise 11
+-- How many customers are there per country? Biggest country on top.
+
+
+-- @block Exercise 12
+-- What is the total revenue across all invoices?
+
+
+-- @block Exercise 13
+-- Which countries have more than 5 customers?
+
+
+-- LEVEL 4: Combining tables
+
+-- @block Exercise 14
+-- Show every album title next to the name of its artist.
+
+
+-- @block Exercise 15
+-- List all tracks with their genre name.
+
+
+-- @block Exercise 16
+-- Which artist has the most albums?
+
+
+-- @block Exercise 17
+-- Which customer spent the most money in total? Show full name and amount.
