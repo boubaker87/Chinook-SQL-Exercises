@@ -1,0 +1,91 @@
+Answears of SQL.exercise:
+
+@block Exercise 1
+SELECT *
+FROM artists
+LIMIT 15;
+
+@block Exercise 2
+SELECT FirstName, LastName
+FROM customers;
+
+@block Exercise 3
+SELECT *
+FROM customers
+WHERE Country = 'Germany';
+
+@block Exercise 4
+SELECT *
+FROM tracks
+WHERE UnitPrice > 0.99;
+
+@block Exercise 5
+SELECT Name, Milliseconds
+FROM tracks
+ORDER BY Milliseconds DESC
+LIMIT 10;
+
+@block Exercise 6
+SELECT *
+FROM artists
+WHERE Name LIKE 'The%';
+
+@block Exercise 7
+SELECT DISTINCT Country
+FROM customers;
+
+@block Exercise 8
+SELECT *
+FROM customers
+WHERE Country IN ('Brazil', 'France', 'Canada');
+
+@block Exercise 9
+SELECT *
+FROM invoices
+WHERE Total BETWEEN 10 AND 20;
+
+@block Exercise 10
+SELECT COUNT(*) AS total_tracks
+FROM tracks;
+
+@block Exercise 11
+SELECT Country, COUNT(*) AS customer_count
+FROM customers
+GROUP BY Country
+ORDER BY customer_count DESC;
+
+@block Exercise 12
+SELECT SUM(Total) AS total_revenue
+FROM invoices;
+
+@block Exercise 13
+SELECT Country, COUNT(*) AS customer_count
+FROM customers
+GROUP BY Country
+HAVING COUNT(*) > 5;
+
+@block Exercise 14
+SELECT albums.Title AS album, artists.Name AS artist
+FROM albums
+JOIN artists ON albums.ArtistId = artists.ArtistId;
+
+@block Exercise 15
+SELECT tracks.Name AS track, genres.Name AS genre
+FROM tracks
+JOIN genres ON tracks.GenreId = genres.GenreId;
+
+@block Exercise 16
+SELECT artists.Name, COUNT(*) AS album_count
+FROM albums
+JOIN artists ON albums.ArtistId = artists.ArtistId
+GROUP BY artists.ArtistId
+ORDER BY album_count DESC
+LIMIT 1;
+
+@block Exercise 17
+SELECT customers.FirstName, customers.LastName, SUM(invoices.Total) AS total_spent
+FROM customers
+JOIN invoices ON customers.CustomerId = invoices.CustomerId
+GROUP BY customers.CustomerId
+ORDER BY total_spent DESC
+LIMIT 1;
