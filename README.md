@@ -18,8 +18,8 @@ Example questions from the exercises:
 
 ## Files
 
-- `exercises.sql`: the 17 questions only
-- `solutions.sql`: my solution queries for all 17 exercises
+- `exercises.sql.txt`: the 17 questions only
+- `solutions.sql.txt`: my solution queries for all 17 exercises
 - `chinook.db`: the SQLite database
 
 ## How to run it
